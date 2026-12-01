@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contactez Manantsoa Céline — e-mail, téléphone et formulaire de message." />
+  <title>Manantsoa Céline — Contact</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c3aed'/%3E%3Ctext x='50%25' y='54%25' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='white' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <a href="index.html" class="brand">Manantsoa<span>.</span></a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="about.html" class="nav-link">À propos</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-small">Parlons-en</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Restons en contact</span>
+          <h1>Parlons de votre <span>projet</span></h1>
+          <p class="section-lead">Une question, une opportunité ou simplement envie d'échanger ? Écrivez-moi !</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="card">
+              <div class="contact-item"><span class="info-icon">✉️</span><div><span class="info-label">E-mail</span><a href="mailto:manantsoaceline@gmail.com">manantsoaceline@gmail.com</a></div></div>
+              <div class="contact-item"><span class="info-icon">📞</span><div><span class="info-label">Téléphone</span><a href="tel:0385585728">038 55 85 728</a></div></div>
+              <div class="contact-item"><span class="info-icon">📍</span><div><span class="info-label">Adresse</span><span class="info-value">Antsahasoa 0303D/0007G, Fianarantsoa</span></div></div>
+              <div class="contact-item"><span class="info-icon">🎓</span><div><span class="info-label">Formation</span><span class="info-value">ENS Fianarantsoa · Faculté des Sciences</span></div></div>
+            </div>
+            <p class="note">Membre de <strong>DIGITECH</strong> — contributrice aux projets innovants de l'association.</p>
+          </div>
+
+          <form class="card reveal" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" placeholder="vous@exemple.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" placeholder="Objet de votre message" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Écrivez votre message ici..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Envoyer le message →</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> <strong>Manantsoa Céline</strong>. Tous droits réservés.</p>
+      <p>Conçu avec ♥ — Portfolio professionnel</p>
+    </footer>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
